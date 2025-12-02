@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #151618;
+  --foreground: #FFFFFF;
+  --primary: #714DFF;
+  --primary-foreground: #FFFFFF;
+  --periwinkle: #3B2F75;
+  --success: #2EA87A;
+  --accent: #2B3039;
+  --muted: #9ca3af;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+}
+
+/* Custom scrollbar - matching Subrogation demo */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.35);
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* Selection highlight - subtle periwinkle */
+::selection {
+  background-color: #be98f34d;
+  color: inherit;
+}
+
+::-moz-selection {
+  background-color: #be98f34d;
+  color: inherit;
+}
